@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tic Tac Toe Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>✨ Tic Tac Toe Battle ✨</h1>
+
+    <!-- Scoreboard -->
+    <div class="scoreboard">
+        <div>X Score: <span id="xScore">0</span></div>
+        <div>O Score: <span id="oScore">0</span></div>
+    </div>
+
+    <!-- Mode Selection -->
+    <div class="modes">
+        <button onclick="setTarget(10)">10 Points</button>
+        <button onclick="setTarget(21)">21 Points</button>
+        <button onclick="setTarget(30)">30 Points</button>
+    </div>
+
+    <!-- Game Status -->
+    <h2 id="status">Player X Turn</h2>
+
+    <!-- Board -->
+    <div class="board" id="board"></div>
+
+    <!-- Controls -->
+    <div class="controls">
+        <button onclick="resetGame()">Reset Game</button>
+        <button onclick="resetAll()">Reset Score</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

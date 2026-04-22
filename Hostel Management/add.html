@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Student</title>
+    <link rel="stylesheet" href="../Hostel Management/style.css">
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Add Student</h2>
+
+    <input type="text" id="name" placeholder="Student Name">
+    <input type="text" id="enroll" placeholder="Enrollment Number">
+    <input type="number" id="marks" placeholder="Marks">
+
+    <select id="status">
+        <option value="In Hostel">In Hostel</option>
+        <option value="On Leave">On Leave</option>
+        <option value="Gone Home">Gone Home</option>
+    </select>
+
+    <button onclick="saveStudent()">Save</button>
+    <a href="index.html" class="btn">Back</a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
