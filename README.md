@@ -62,6 +62,7 @@ This project demonstrates logic building, DOM manipulation, and interactive UI d
 
 ```
 /Hostel-Attendance
+        add.html
     ├── index.html
     ├── style.css
     └── script.js
